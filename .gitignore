@@ -1,3 +1,11 @@
 target/
 .env
 Cargo.lock
+
+# --- Abyss Mind Memory DB ---
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+.env
