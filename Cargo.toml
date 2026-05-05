@@ -9,3 +9,10 @@ reqwest = { version = "0.12", default-features = false, features = ["json", "rus
 serde_json = "1"
 colored = "2"
 walkdir = "2"
+
+# --- Abyss Mind Memory System ---
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+sqlx = { version = "0.7", features = ["runtime-tokio", "sqlite", "macros", "chrono"] }
+stopwords = "0.1.1"
